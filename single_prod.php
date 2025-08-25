@@ -14,9 +14,8 @@ if(isset($_GET['product_id'])){
 
       $product = $stmt->get_result(); //[]
 
-
-}else{
-
+}
+else{
   header('location : index.php');
 }
 
@@ -52,7 +51,7 @@ if(isset($_GET['product_id'])){
         </div>
           
         <div class="col-lg-6 col-md-12 col-md-12">
-            <h6>Category: <?php echo $row['product_category'] ;?></h6>
+            <h6 style="color: red;">Category: <?php echo $row['product_category'] ;?></h6>
             <h3 class="py-4"><?php echo $row['product_name'] ;?></h3>
             <h2>$<?php echo $row['product_price'] ;?></h2>
 
